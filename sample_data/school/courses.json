@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Mathematics",
+    "slots": 30
+  },
+  {
+    "id": 2,
+    "title": "Computer Science",
+    "slots": 25
+  },
+  {
+    "id": 3,
+    "title": "Physics",
+    "slots": 20
+  },
+  {
+    "id": 4,
+    "title": "Literature",
+    "slots": 35
+  }
+]

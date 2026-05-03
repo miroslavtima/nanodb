@@ -1,0 +1,38 @@
+{
+  "students": {
+    "columns": [
+      "id",
+      "name",
+      "age",
+      "grade"
+    ],
+    "types": {
+      "id": "int4",
+      "name": "varchar",
+      "age": "int4",
+      "grade": "float4"
+    }
+  },
+  "courses": {
+    "columns": [
+      "id",
+      "title",
+      "slots"
+    ],
+    "types": {
+      "id": "int4",
+      "title": "varchar",
+      "slots": "int4"
+    }
+  },
+  "enrollments": {
+    "columns": [
+      "student_id",
+      "course_id"
+    ],
+    "types": {
+      "student_id": "int4",
+      "course_id": "int4"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "age": 20,
+    "grade": 9.2
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "age": 22,
+    "grade": 7.5
+  },
+  {
+    "id": 3,
+    "name": "Carol",
+    "age": 21,
+    "grade": 8.5
+  },
+  {
+    "id": 4,
+    "name": "David",
+    "age": 23,
+    "grade": 7.1
+  },
+  {
+    "id": 5,
+    "name": "Eve",
+    "age": 20,
+    "grade": 9.7
+  },
+  {
+    "id": 7,
+    "name": "Grace",
+    "age": 22,
+    "grade": 8.0
+  },
+  {
+    "id": 8,
+    "name": "Heidi",
+    "age": 21,
+    "grade": 7.4
+  }
+]
